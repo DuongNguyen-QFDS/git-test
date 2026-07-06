@@ -21,3 +21,7 @@ def login_with_google():
     # OAuth2 authentication logic goes here
     return {"status": "success", "provider": "google"}
 
+def hello_world():
+    print("xinchao")
+
+
