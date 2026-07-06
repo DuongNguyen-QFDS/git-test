@@ -14,3 +14,10 @@
 
 def login():
     pass
+
+def login_with_google():
+    """Initiates Google OAuth2 login flow."""
+    print("Redirecting user to Google Accounts for authentication...")
+    # OAuth2 authentication logic goes here
+    return {"status": "success", "provider": "google"}
+
